@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090711" />
+  <meta name="description" content="Sukanya Penaganti — Cybersecurity and Software Development portfolio." />
+  <title>Sukanya Penaganti | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090711;--panel:#12101d;--panel2:#181426;--text:#f7f4ff;--muted:#aaa3bb;--purple:#a78bfa;--pink:#e879f9;--line:rgba(196,181,253,.16);--glow:rgba(167,139,250,.2)}
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(126,34,206,.18),transparent 34%),radial-gradient(ellipse at 0% 35%,rgba(88,28,135,.13),transparent 30%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(9,7,17,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.15rem "Space Grotesk";letter-spacing:-.04em}.brand span{color:var(--purple)}
+    .navlinks{display:flex;gap:24px;align-items:center;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:var(--text)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 11px;font-size:1.1rem}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;padding:90px 0 75px}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:#d8c9ff;border:1px solid rgba(167,139,250,.3);background:rgba(167,139,250,.08);padding:8px 13px;border-radius:99px;font-size:.82rem}
+    .dot{width:7px;height:7px;background:#c4b5fd;border-radius:50%;box-shadow:0 0 12px #c4b5fd}
+    h1,h2,h3{font-family:"Space Grotesk";line-height:1.12;letter-spacing:-.04em}h1{font-size:clamp(3rem,7vw,5.5rem);margin:24px 0 18px}h1 span,.gradient{background:linear-gradient(100deg,#c4b5fd,#e879f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{font-size:1.08rem;color:var(--muted);max-width:650px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:12px;font-weight:700;font-size:.92rem;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:linear-gradient(110deg,#8b5cf6,#c026d3);border:0;box-shadow:0 10px 30px rgba(147,51,234,.22)}.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+    .hero-card{background:linear-gradient(145deg,rgba(167,139,250,.14),rgba(232,121,249,.04));border:1px solid rgba(196,181,253,.25);border-radius:28px;padding:28px;box-shadow:0 25px 80px rgba(0,0,0,.3);position:relative;overflow:hidden}
+    .hero-card:before{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:rgba(168,85,247,.17);filter:blur(55px);right:-65px;top:-60px}
+    .terminal{position:relative;background:#0c0a14;border:1px solid var(--line);border-radius:18px;padding:19px;font: .85rem/1.9 ui-monospace,SFMono-Regular,monospace;color:#c4b5fd}
+    .terminal .muted{color:#756d87}.terminal .green{color:#86efac}.terminal .pink{color:#f0abfc}
+    .statrow{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px;position:relative}.stat{background:rgba(12,10,20,.75);border:1px solid var(--line);border-radius:14px;padding:15px}.stat strong{display:block;font:700 1.25rem "Space Grotesk"}.stat small{color:var(--muted)}
+    section{padding:76px 0;scroll-margin-top:70px}.section-head{margin-bottom:32px}.kicker{color:var(--purple);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4vw,3rem);margin:9px 0}.section-head p{color:var(--muted);max-width:680px;margin:0}
+    .about-grid,.project-grid,.two-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(24,20,38,.96),rgba(15,12,24,.96));border:1px solid var(--line);border-radius:20px;padding:24px}.card h3{font-size:1.2rem;margin:0 0 12px}.card p{color:var(--muted);margin:0}.taglist{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.tag{font-size:.8rem;color:#ddd2ff;background:rgba(167,139,250,.1);border:1px solid rgba(167,139,250,.2);padding:6px 10px;border-radius:99px}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card .icon{font-size:1.45rem;margin-bottom:12px}.skill-card h3{margin-bottom:14px}.skill-card p{font-size:.92rem}
+    .project-card{display:flex;flex-direction:column;min-height:270px}.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:15px}.project-mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#7c3aed,#c026d3);display:grid;place-items:center;font-weight:800}.project-card p{margin-bottom:18px}.project-card .taglist{margin-top:auto}
+    .timeline{border-left:1px solid rgba(167,139,250,.35);margin-left:8px;padding-left:25px;display:grid;gap:20px}.timeline-item{position:relative}.timeline-item:before{content:"";position:absolute;left:-31px;top:6px;width:11px;height:11px;border-radius:50%;background:#c4b5fd;box-shadow:0 0 15px #a78bfa}.timeline-item h3{margin:0 0 5px}.timeline-item p{margin:0;color:var(--muted)}
+    .achievement-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.achievement{padding:17px 18px;border:1px solid var(--line);border-radius:15px;background:rgba(24,20,38,.72);display:flex;gap:12px}.achievement b{color:#e9ddff}.achievement span{color:var(--muted);font-size:.9rem}
+    .contact{background:linear-gradient(130deg,rgba(124,58,237,.16),rgba(192,38,211,.08));border:1px solid var(--line);border-radius:26px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:24px}.contact h2{font-size:2.2rem;margin:0 0 8px}.contact p{color:var(--muted);margin:0}
+    footer{padding:30px 0;color:#827b91;font-size:.85rem;border-top:1px solid var(--line)}footer .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding:75px 0 45px}.hero-card{max-width:540px}.skills{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#100d1a;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}}
+    @media(max-width:560px){section{padding:58px 0}.skills,.about-grid,.project-grid,.two-grid,.achievement-list{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column;padding:26px}.hero{padding-top:55px}h1{font-size:3.25rem}.card{padding:20px}}
+  </style>
+</head>
+<body>
+<header><div class="container"><nav>
+  <a class="brand" href="#home">SUKANYA<span>.</span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <div class="navlinks" id="navlinks">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+  </div>
+</nav></div></header>
+<main>
+  <div class="container hero" id="home">
+    <div class="reveal">
+      <div class="eyebrow"><span class="dot"></span> Open to entry-level opportunities</div>
+      <h1>Hi, I'm<br><span>Sukanya Penaganti.</span></h1>
+      <h2 style="font-size:clamp(1.25rem,3vw,1.8rem);font-weight:500;letter-spacing:-.03em;margin:0">Cybersecurity &amp; Software Development</h2>
+      <p>Final-year Computer Science student passionate about building useful software and understanding how to protect digital systems. I enjoy learning, solving problems, and turning ideas into practical projects.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="#contact">Get in touch</a><a class="btn" href="https://www.linkedin.com/in/sukanya-penaganti-30045b32a/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+    </div>
+    <div class="hero-card reveal">
+      <div class="terminal">
+        <div class="muted">┌── sukanya@portfolio:~</div>
+        <div><span class="green">$</span> whoami</div>
+        <div class="pink">Cybersecurity Learner</div>
+        <div class="pink">Software Development Enthusiast</div>
+        <br><div><span class="green">$</span> focus --current</div>
+        <div>→ Network &amp; application security</div>
+        <div>→ Python &amp; web fundamentals</div>
+        <div>→ Practical problem solving</div>
+        <br><div><span class="green">$</span> status</div>
+        <div class="green">Ready to learn. Ready to contribute.</div>
+        <div class="muted">└────────────────────────────</div>
+      </div>
+      <div class="statrow"><div class="stat"><strong>2027</strong><small>Graduation target</small></div><div class="stat"><strong>2 Domains</strong><small>Security + Software</small></div></div>
+    </div>
+  </div>
+
+  <section id="about"><div class="container">
+    <div class="section-head reveal"><div class="kicker">01 / About</div><h2>A little about <span class="gradient">me</span></h2><p>Curious by nature, consistent in learning, and interested in technology that solves real-world problems.</p></div>
+    <div class="about-grid">
+      <article class="card reveal"><h3>My profile</h3><p>I am pursuing B.Tech in Computer Science and Engineering at Kakinada Institute of Engineering and Technology. My interests span cybersecurity and software development, allowing me to approach technology from both a building and protection perspective.</p><div class="taglist"><span class="tag">Quick learner</span><span class="tag">Problem solving</span><span class="tag">Teamwork</span><span class="tag">Communication</span></div></article>
+      <article class="card reveal"><h3>Education</h3><p><strong style="color:#f4edff">B.Tech — Computer Science &amp; Engineering</strong><br>Kakinada Institute of Engineering and Technology (KIET)<br><span style="color:#aaa3bb">2024 – 2027 · Final year · CGPA: 7.9</span></p><br><p><strong style="color:#f4edff">Diploma — Electronics &amp; Communication Engineering</strong><br>Aditya Polytechnic College, Surampalem<br><span style="color:#aaa3bb">2021 – 2024 · Percentage: 84%</span></p></article>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="container">
+    <div class="section-head reveal"><div class="kicker">02 / Skills</div><h2>Tools &amp; <span class="gradient">technologies</span></h2><p>Core skills and tools I have worked with or studied. I am continuously improving through hands-on practice.</p></div>
+    <div class="skills">
+      <article class="card skill-card reveal"><div class="icon">⌘</div><h3>Programming &amp; Web</h3><p>Python (basics), SQL, HTML, CSS</p></article>
+      <article class="card skill-card reveal"><div class="icon">◈</div><h3>Cybersecurity</h3><p>Networking fundamentals, ethical hacking concepts, threat detection</p></article>
+      <article class="card skill-card reveal"><div class="icon">⌁</div><h3>Security Tools</h3><p>Wireshark, Nmap</p></article>
+      <article class="card skill-card reveal"><div class="icon">▤</div><h3>Core Concepts</h3><p>Operating Systems, Computer Networks, SQL fundamentals</p></article>
+      <article class="card skill-card reveal"><div class="icon">✦</div><h3>Professional Skills</h3><p>Communication, teamwork, problem solving, analytical thinking</p></article>
+      <article class="card skill-card reveal"><div class="icon">↗</div><h3>Learning Mindset</h3><p>Quick learning, time management, adaptability, continuous learning</p></article>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="container">
+    <div class="section-head reveal"><div class="kicker">03 / Projects</div><h2>Selected <span class="gradient">work</span></h2><p>Practical work that reflects my interest in security, software, and problem solving.</p></div>
+    <div class="project-grid">
+      <article class="card project-card reveal"><div class="project-top"><div class="project-mark">AI</div><span class="tag">Featured project</span></div><h3>AegisAI — AI-Powered SOC Dashboard</h3><p>A Flask-based Security Operations Center dashboard that analyzes uploaded logs, identifies suspicious activity, and presents threat alerts with risk indicators. Detection areas include SQL injection, brute force, failed logins, and port scanning.</p><div class="taglist"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Bootstrap</span><span class="tag">Log Analysis</span><span class="tag">SOC</span></div></article>
+      <article class="card project-card reveal"><div class="project-top"><div class="project-mark">⌕</div><span class="tag">Cybersecurity</span></div><h3>Security Learning &amp; Lab Practice</h3><p>Hands-on learning across networking, ethical hacking, packet analysis, and security fundamentals through academic lab work and guided practice.</p><div class="taglist"><span class="tag">Wireshark</span><span class="tag">Nmap</span><span class="tag">Networking</span><span class="tag">Security Basics</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="container">
+    <div class="section-head reveal"><div class="kicker">04 / Experience &amp; learning</div><h2>Learning through <span class="gradient">experience</span></h2><p>Internship and certification experiences that support my academic learning.</p></div>
+    <div class="two-grid">
+      <article class="card reveal"><h3>Internships</h3><div class="timeline">
+        <div class="timeline-item"><h3>InternPe</h3><p>Internship experience — building practical exposure and strengthening technical fundamentals.</p></div>
+        <div class="timeline-item"><h3>CodSoft</h3><p>Internship experience — developing practical skills through assigned learning tasks.</p></div>
+      </div></article>
+      <article class="card reveal"><h3>Certifications &amp; programs</h3><div class="timeline">
+        <div class="timeline-item"><h3>Infosys Springboard</h3><p>Python learning program / certification.</p></div>
+        <div class="timeline-item"><h3>FMML</h3><p>Foundations of Modern Machine Learning program.</p></div>
+        <div class="timeline-item"><h3>NPTEL</h3><p>Course certification — add the exact course title from your certificate.</p></div>
+      </div></article>
+    </div>
+  </div></section>
+
+  <section id="achievements"><div class="container">
+    <div class="section-head reveal"><div class="kicker">05 / Achievements</div><h2>Milestones &amp; <span class="gradient">recognition</span></h2><p>Academic consistency and participation across technical and extracurricular events.</p></div>
+    <div class="achievement-list">
+      <div class="achievement reveal">🏅 <div><b>Academic performance</b><br><span>2nd rank in B.Tech 1st, 2nd, and 3rd year.</span></div></div>
+      <div class="achievement reveal">🛡️ <div><b>Spotlight 2025</b><br><span>3rd place — Cyber Security.</span></div></div>
+      <div class="achievement reveal">🛡️ <div><b>Spotlight 2026</b><br><span>3rd place — Cyber Security.</span></div></div>
+      <div class="achievement reveal">✍️ <div><b>Essay Writing</b><br><span>1st prize.</span></div></div>
+      <div class="achievement reveal">🔬 <div><b>Science Day / VEDA</b><br><span>1st prize.</span></div></div>
+      <div class="achievement reveal">➗ <div><b>Mathematics Day</b><br><span>2nd prize.</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="container">
+    <div class="contact reveal"><div><div class="kicker">06 / Contact</div><h2>Let's connect.</h2><p>Interested in entry-level opportunities, internships, and learning collaborations in cybersecurity or software development.</p><p style="margin-top:12px"><a href="mailto:sukanyapenaganti3012@gmail.com" style="color:#d8c9ff">sukanyapenaganti3012@gmail.com</a></p></div>
+      <div class="actions" style="margin:0"><a class="btn primary" href="mailto:sukanyapenaganti3012@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/sukanya-penaganti-30045b32a/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/Sukanyapenaganti" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="container"><span>© <span id="year"></span> Sukanya Penaganti. Built with purpose.</span><span>Cybersecurity · Software Development · Continuous Learning</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const navlinks=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>navlinks.classList.toggle('open'));
+  navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navlinks.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
